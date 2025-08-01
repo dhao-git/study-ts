@@ -1,0 +1,23 @@
+*.log*
+.cache
+.DS_Store
+.idea
+.vscode
+.history
+dist
+es
+lib
+# npm
+node_modules
+# package-lock.json
+
+# dist file
+#es
+#lib
+#site
+
+# test
+test/coverage
+node_modules
+node_modules
+**/node_modules

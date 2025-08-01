@@ -1,0 +1,23 @@
+{
+  "name": "study-ts",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "tsc -noEmitOnError --watch"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dhao-git/study-ts.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/dhao-git/study-ts/issues"
+  },
+  "homepage": "https://github.com/dhao-git/study-ts#readme",
+  "dependencies": {
+    "typescript": "^5.9.2"
+  }
+}
